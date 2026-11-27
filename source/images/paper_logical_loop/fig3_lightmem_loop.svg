@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="710" viewBox="0 0 1260 710" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+  <defs>
+    <marker id="arrLm" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#059669"/>
+    </marker>
+    <marker id="arrLmBack" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#0f766e"/>
+    </marker>
+  </defs>
+
+  <rect width="1260" height="710" rx="14" fill="#ffffff" stroke="#dbe2ea"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#111827">LightMem（ICLR 2026）五环逻辑闭环与模块因果映射</text>
+  <text x="40" y="76" font-size="14.5" fill="#64748b">Fang et al.：站在 LongMemEval 尺子上直击 MAG 系统高开销顽疾，用三阶段认知解耦外移精度—效率帕累托前沿</text>
+
+  <!-- Top 5-stage loop -->
+  <rect x="44" y="106" width="212" height="176" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="60" y="133" font-size="15" font-weight="700" fill="#047857">① 痛点与根因锚定</text>
+  <text x="60" y="159" font-size="12.5" fill="#064e3b">• MAG 解决无状态问题，</text>
+  <text x="60" y="179" font-size="12.5" fill="#064e3b">  却带来高 Token/高延迟</text>
+  <text x="60" y="201" font-size="12.5" fill="#064e3b">• Table 1 理论复杂度剖析</text>
+  <text x="60" y="222" font-size="12.5" fill="#064e3b">• 三大病根：原话冗余、</text>
+  <text x="60" y="242" font-size="12.5" fill="#064e3b">  逐轮调用、在线同步更新</text>
+  <text x="60" y="266" font-size="12" fill="#059669" font-weight="600">锁定：精度—效率失衡</text>
+
+  <line x1="256" y1="194" x2="280" y2="194" stroke="#059669" stroke-width="2" marker-end="url(#arrLm)"/>
+
+  <rect x="284" y="106" width="212" height="176" rx="10" fill="#f0fdfa" stroke="#5eead4"/>
+  <text x="300" y="133" font-size="15" font-weight="700" fill="#0f766e">② 认知假设与建模</text>
+  <text x="300" y="159" font-size="12.5" fill="#134e4a">• 引入 Atkinson–Shiffrin</text>
+  <text x="300" y="179" font-size="12.5" fill="#134e4a">  三阶段人类记忆模型</text>
+  <text x="300" y="201" font-size="12.5" fill="#134e4a">• 核心假设：过滤噪声与</text>
+  <text x="300" y="222" font-size="12.5" fill="#134e4a">  离线整合可同时提效提准</text>
+  <text x="300" y="243" font-size="12.5" fill="#134e4a">• 严格 1:1 映射三模块</text>
+  <text x="300" y="266" font-size="12" fill="#0d9488" font-weight="600">无多余零件的克制设计</text>
+
+  <line x1="496" y1="194" x2="520" y2="194" stroke="#059669" stroke-width="2" marker-end="url(#arrLm)"/>
+
+  <rect x="524" y="106" width="212" height="176" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="540" y="133" font-size="15" font-weight="700" fill="#1d4ed8">③ 主实验多维验证</text>
+  <text x="540" y="159" font-size="12.5" fill="#1e3a8a">• LongMemEval &amp; LoCoMo</text>
+  <text x="540" y="179" font-size="12.5" fill="#1e3a8a">• GPT / Qwen 双骨架</text>
+  <text x="540" y="201" font-size="12.5" fill="#1d4ed8" font-weight="600">• 精度最高 +7.7% / +29.3%</text>
+  <text x="540" y="222" font-size="12.5" fill="#1e3a8a">• 总 Token 降 38× / 20.9×</text>
+  <text x="540" y="243" font-size="12.5" fill="#1d4ed8" font-weight="600">• 在线 Token 降 106× / 117×</text>
+  <text x="540" y="266" font-size="12" fill="#2563eb" font-weight="600">在线 API 降 159× / 310×</text>
+
+  <line x1="736" y1="194" x2="760" y2="194" stroke="#059669" stroke-width="2" marker-end="url(#arrLm)"/>
+
+  <rect x="764" y="106" width="212" height="176" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="780" y="133" font-size="15" font-weight="700" fill="#c2410c">④ 因果剥离与消融</text>
+  <text x="780" y="159" font-size="12.5" fill="#7c2d12">• 去预压缩 / 去主题切分：</text>
+  <text x="780" y="179" font-size="12.5" fill="#7c2d12">  噪声回升且成本反弹</text>
+  <text x="780" y="201" font-size="12.5" fill="#7c2d12">• 关睡眠更新改同步在线：</text>
+  <text x="780" y="222" font-size="12.5" fill="#7c2d12">  重现传统在线延迟尖峰</text>
+  <text x="780" y="243" font-size="12.5" fill="#7c2d12">• 扫描压缩率 r 与阈值 t_h</text>
+  <text x="780" y="266" font-size="12" fill="#ea580c" font-weight="600">排除调参偶然性</text>
+
+  <line x1="976" y1="194" x2="1000" y2="194" stroke="#059669" stroke-width="2" marker-end="url(#arrLm)"/>
+
+  <rect x="1004" y="106" width="212" height="176" rx="10" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="1020" y="133" font-size="15" font-weight="700" fill="#6d28d9">⑤ 机理归纳与回扣</text>
+  <text x="1020" y="159" font-size="12.5" fill="#4c1d95">• 证明“更轻”与“更准”</text>
+  <text x="1020" y="179" font-size="12.5" fill="#4c1d95">  并非零和博弈，去噪即增准</text>
+  <text x="1020" y="201" font-size="12.5" fill="#4c1d95">• 厘清在线/离线职责边界</text>
+  <text x="1020" y="222" font-size="12.5" fill="#4c1d95">• 讨论实时强翻转与压缩</text>
+  <text x="1020" y="242" font-size="12.5" fill="#4c1d95">  细粒度保真的适用前提</text>
+  <text x="1020" y="266" font-size="12" fill="#7c3aed" font-weight="600">完整回扣开篇两难命题</text>
+
+  <!-- Return arrow for top loop -->
+  <path d="M 1110 282 L 1110 318 L 150 318 L 150 286" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arrLmBack)"/>
+  <rect x="405" y="305" width="450" height="24" rx="12" fill="#ccfbf1"/>
+  <text x="630" y="321" font-size="12.5" font-weight="700" fill="#115e59" text-anchor="middle">因果闭环：开篇拆出的三大开销根因，被下方三级解耦模块逐一消化</text>
+
+  <!-- Bottom panel: 1:1 Root Cause to Module Mapping -->
+  <text x="44" y="366" font-size="16" font-weight="700" fill="#111827">核心承重墙：开篇根因与 Light1 / Light2 / Light3 的 1:1 对应关系</text>
+
+  <!-- Card 1 -->
+  <rect x="44" y="384" width="364" height="218" rx="12" fill="#f8fbff" stroke="#93c5fd"/>
+  <rect x="60" y="400" width="234" height="28" rx="6" fill="#dbeafe"/>
+  <text x="72" y="419" font-size="14" font-weight="700" fill="#1e40af">Light1：认知启发感官记忆</text>
+  <text x="60" y="452" font-size="13" font-weight="700" fill="#b91c1c">对应病根：原始对话冗长 + 跨话题混杂</text>
+  <text x="60" y="479" font-size="12.5" fill="#334155">• 轻量预压缩：用 LLMLingua-2 在进入主 LLM 前</text>
+  <text x="60" y="500" font-size="12.5" fill="#334155">  按信息熵/保留概率剔除寒暄与冗余词元</text>
+  <text x="60" y="524" font-size="12.5" fill="#334155">• 混合主题切分：结合注意力与语义相似度，</text>
+  <text x="60" y="545" font-size="12.5" fill="#334155">  将长对话流切为语义内聚的主题段</text>
+  <rect x="60" y="560" width="332" height="28" rx="6" fill="#eff6ff"/>
+  <text x="72" y="579" font-size="12" font-weight="600" fill="#1d4ed8">作用：源头降噪，切断话题串扰与输入膨胀</text>
+
+  <!-- Card 2 -->
+  <rect x="448" y="384" width="364" height="218" rx="12" fill="#fffaf5" stroke="#fdba74"/>
+  <rect x="464" y="400" width="246" height="28" rx="6" fill="#ffedd5"/>
+  <text x="476" y="419" font-size="14" font-weight="700" fill="#9a3412">Light2：主题感知短期记忆（STM）</text>
+  <text x="464" y="452" font-size="13" font-weight="700" fill="#b91c1c">对应病根：逐轮触发 LLM 调用，API 频次爆炸</text>
+  <text x="464" y="479" font-size="12.5" fill="#334155">• 主题缓冲汇聚：将同主题片段暂存至 STM，</text>
+  <text x="464" y="500" font-size="12.5" fill="#334155">  累计达到容量阈值 t_h 后再统一触发整理</text>
+  <text x="464" y="524" font-size="12.5" fill="#334155">• 结构化摘要：用骨干模型按主题簇生成紧凑</text>
+  <text x="464" y="545" font-size="12.5" fill="#334155">  摘要，兼顾语义密度与检索可读性</text>
+  <rect x="464" y="560" width="332" height="28" rx="6" fill="#fff7ed"/>
+  <text x="476" y="579" font-size="12" font-weight="600" fill="#c2410c">作用：大幅削减 API 往返次数，保持记忆整洁</text>
+
+  <!-- Card 3 -->
+  <rect x="852" y="384" width="364" height="218" rx="12" fill="#f6fef9" stroke="#86efac"/>
+  <rect x="868" y="400" width="276" height="28" rx="6" fill="#d1fae5"/>
+  <text x="880" y="419" font-size="14" font-weight="700" fill="#065f46">Light3：长期记忆 + 离线睡眠更新</text>
+  <text x="868" y="452" font-size="13" font-weight="700" fill="#b91c1c">对应病根：在线同步更新阻塞推理延迟</text>
+  <text x="868" y="479" font-size="12.5" fill="#334155">• 读写彻底解耦：在线只做轻量写入与检索，</text>
+  <text x="868" y="500" font-size="12.5" fill="#334155">  重度融合/去重/改写推迟到离线“睡眠期”</text>
+  <text x="868" y="524" font-size="12.5" fill="#334155">• 时序更新队列：按相似度建并行更新队列，</text>
+  <text x="868" y="545" font-size="12.5" fill="#334155">  加时间戳约束避免旧记忆反向覆盖新事实</text>
+  <rect x="868" y="560" width="332" height="28" rx="6" fill="#ecfdf5"/>
+  <text x="880" y="579" font-size="12" font-weight="600" fill="#047857">作用：把在线开销压到极限，离线安全巩固记忆</text>
+
+  <!-- Bottom bar -->
+  <rect x="44" y="622" width="1172" height="44" rx="10" fill="#f1f5f9"/>
+  <text x="630" y="649" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">方法论文最怕“动机讲 A，设计拼 B+C+D，实验只报总分”；LightMem 的高分在于每个模块都只解决引言里的一个具体病根。</text>
+  <text x="40" y="692" font-size="12" fill="#94a3b8">原创示意；架构与官方指标据 Fang et al. (ICLR 2026), LightMem (arXiv:2510.18866v4) 整理。</text>
+</svg>

@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="680" viewBox="0 0 1260 680" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+  <defs>
+    <marker id="arrLme" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrLmeBack" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <rect width="1260" height="680" rx="14" fill="#ffffff" stroke="#dbe2ea"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#111827">LongMemEval（ICLR 2025）五环逻辑闭环拆解</text>
+  <text x="40" y="76" font-size="14.5" fill="#64748b">Wu et al.：先证明现有对话与长文本基准漏掉持续交互记忆，再造准尺子、测出 30% 掉点并归因到三阶段流水线</text>
+
+  <!-- Column 1 -->
+  <rect x="44" y="108" width="212" height="134" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="60" y="135" font-size="15" font-weight="700" fill="#1d4ed8">① 痛点与实证揭露</text>
+  <text x="60" y="162" font-size="12.5" fill="#1e3a8a">• 旧基准多为人-人静态闲聊</text>
+  <text x="60" y="183" font-size="12.5" fill="#1e3a8a">  （MSC / LoCoMo / PerLTQA）</text>
+  <text x="60" y="204" font-size="12.5" fill="#1e3a8a">• 缺少动态知识更新与拒答</text>
+  <text x="60" y="225" font-size="12.5" fill="#1e3a8a">• 先导实测商用助手露怯</text>
+
+  <line x1="256" y1="175" x2="280" y2="175" stroke="#2563eb" stroke-width="2" marker-end="url(#arrLme)"/>
+
+  <!-- Column 2 -->
+  <rect x="284" y="108" width="212" height="134" rx="10" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="300" y="135" font-size="15" font-weight="700" fill="#4338ca">② 基准构建与效度自证</text>
+  <text x="300" y="162" font-size="12.5" fill="#312e81">• 5 维能力 × 6 类题型</text>
+  <text x="300" y="183" font-size="12.5" fill="#312e81">• 500 道人工精标并严筛歧义</text>
+  <text x="300" y="204" font-size="12.5" fill="#312e81">• 证据针人工编辑保证自然度</text>
+  <text x="300" y="225" font-size="12.5" fill="#312e81">• 可自由伸缩草堆（S / M）</text>
+
+  <line x1="496" y1="175" x2="520" y2="175" stroke="#2563eb" stroke-width="2" marker-end="url(#arrLme)"/>
+
+  <!-- Column 3 -->
+  <rect x="524" y="108" width="212" height="134" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="540" y="135" font-size="15" font-weight="700" fill="#c2410c">③ 诊断指标与裁判校准</text>
+  <text x="540" y="162" font-size="12.5" fill="#7c2d12">• 检索侧：Recall@k / NDCG</text>
+  <text x="540" y="183" font-size="12.5" fill="#7c2d12">• 阅读侧：5 维分项 QA 准确率</text>
+  <text x="540" y="204" font-size="12.5" fill="#7c2d12">• GPT-4o 自动裁判评测</text>
+  <text x="540" y="225" font-size="12.5" fill="#7c2d12">• 专门做人工专家一致性核验</text>
+
+  <line x1="736" y1="175" x2="760" y2="175" stroke="#2563eb" stroke-width="2" marker-end="url(#arrLme)"/>
+
+  <!-- Column 4 -->
+  <rect x="764" y="108" width="212" height="134" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="780" y="135" font-size="15" font-weight="700" fill="#b91c1c">④ 反差评测与干预实验</text>
+  <text x="780" y="162" font-size="12.5" fill="#7f1d1d">• 设 Oracle 作为洁净上界</text>
+  <text x="780" y="183" font-size="12.5" fill="#7f1d1d">• 对比完整历史 S/M 性能滑坡</text>
+  <text x="780" y="204" font-size="12.5" fill="#7f1d1d">• 测闭源与开源长窗代表模型</text>
+  <text x="780" y="225" font-size="12.5" fill="#7f1d1d">• 检验粒度/扩展/CoN 干预</text>
+
+  <line x1="976" y1="175" x2="1000" y2="175" stroke="#2563eb" stroke-width="2" marker-end="url(#arrLme)"/>
+
+  <!-- Column 5 -->
+  <rect x="1004" y="108" width="212" height="134" rx="10" fill="#ecfdf5" stroke="#86efac"/>
+  <text x="1020" y="135" font-size="15" font-weight="700" fill="#047857">⑤ 归因建模与开篇回扣</text>
+  <text x="1020" y="162" font-size="12.5" fill="#065f46">• 拆出统一三阶段记忆框架：</text>
+  <text x="1020" y="183" font-size="12.5" fill="#065f46">  Indexing / Retrieval / Reading</text>
+  <text x="1020" y="204" font-size="12.5" fill="#065f46">• 锁定更新冲突与拒答幻觉</text>
+  <text x="1020" y="225" font-size="12.5" fill="#065f46">• 为后续方法给出优化抓手</text>
+
+  <!-- Row 2: Key Empirical Evidence -->
+  <rect x="44" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="60" y="288" font-size="13" font-weight="700" fill="#334155">关键实证锚点</text>
+  <text x="60" y="313" font-size="12.5" fill="#475569">商用记忆助手先导测试：</text>
+  <text x="60" y="335" font-size="12.5" fill="#1d4ed8" font-weight="600">ChatGPT 仅 57.7%</text>
+  <text x="60" y="357" font-size="12.5" fill="#475569">Coze 表现更低，直接打破</text>
+  <text x="60" y="378" font-size="12.5" fill="#475569">“已有记忆功能够用”的错觉</text>
+
+  <rect x="284" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="300" y="288" font-size="13" font-weight="700" fill="#334155">数据规模与分层</text>
+  <text x="300" y="313" font-size="12.5" fill="#475569">• 500 题：MR 133 / TR 133</text>
+  <text x="300" y="334" font-size="12.5" fill="#475569">  KU 78 / IE 三子类共 156</text>
+  <text x="300" y="355" font-size="12.5" fill="#475569">  另含约 30 题拒答测试</text>
+  <text x="300" y="378" font-size="12.5" fill="#4338ca" font-weight="600">S: ~115k / M: ~1.5M tokens</text>
+
+  <rect x="524" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="540" y="288" font-size="13" font-weight="700" fill="#334155">尺子校准结果</text>
+  <text x="540" y="313" font-size="12.5" fill="#475569">GPT-4o 自动裁判与人工专家</text>
+  <text x="540" y="336" font-size="12.5" fill="#c2410c" font-weight="600">一致性超过 97%</text>
+  <text x="540" y="358" font-size="12.5" fill="#475569">同时坦诚指出微小分歧集中</text>
+  <text x="540" y="379" font-size="12.5" fill="#475569">在偏好推断与拒答题型上</text>
+
+  <rect x="764" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="780" y="288" font-size="13" font-weight="700" fill="#334155">核心性能反差</text>
+  <text x="780" y="313" font-size="12.5" fill="#475569">GPT-4o Oracle 上界：87.0%</text>
+  <text x="780" y="335" font-size="12.5" fill="#b91c1c" font-weight="600">LongMemEval-S 跌至 60.6%</text>
+  <text x="780" y="357" font-size="12.5" fill="#475569">相对滑坡约 30%，开源模型</text>
+  <text x="780" y="378" font-size="12.5" fill="#475569">滑坡甚至达 40%–66%</text>
+
+  <rect x="1004" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="1020" y="288" font-size="13" font-weight="700" fill="#334155">提炼的三项关键优化</text>
+  <text x="1020" y="313" font-size="12.5" fill="#475569">1. 会话分解（调细值粒度）</text>
+  <text x="1020" y="335" font-size="12.5" fill="#475569">2. 事实增强键扩展（强索引）</text>
+  <text x="1020" y="357" font-size="12.5" fill="#475569">3. 时间感知查询扩展（精检索）</text>
+  <text x="1020" y="379" font-size="12.5" fill="#047857" font-weight="600">+ CoN 缓解阅读噪声退化</text>
+
+  <!-- Row 3: Reviewer Defense -->
+  <rect x="44" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="60" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
+  <text x="60" y="481" font-size="12" fill="#78350f">“已有 LoCoMo / RULER，</text>
+  <text x="60" y="501" font-size="12" fill="#78350f">为什么还要新基准？”</text>
+
+  <rect x="284" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="300" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
+  <text x="300" y="481" font-size="12" fill="#78350f">“500 题是不是太少？</text>
+  <text x="300" y="501" font-size="12" fill="#78350f">会不会题干含糊或污染？”</text>
+
+  <rect x="524" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="540" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
+  <text x="540" y="481" font-size="12" fill="#78350f">“LLM 当裁判靠不靠谱？</text>
+  <text x="540" y="501" font-size="12" fill="#78350f">只给总分看不出败因？”</text>
+
+  <rect x="764" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="780" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
+  <text x="780" y="481" font-size="12" fill="#78350f">“模型答错是推理太弱，</text>
+  <text x="780" y="501" font-size="12" fill="#78350f">还是长程记忆真的垮了？”</text>
+
+  <rect x="1004" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="1020" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
+  <text x="1020" y="481" font-size="12" fill="#78350f">“除了发榜吐槽分数低，</text>
+  <text x="1020" y="501" font-size="12" fill="#78350f">对社区后续研究有何指导？”</text>
+
+  <!-- Closure feedback arrow -->
+  <path d="M 1110 526 L 1110 584 L 150 584 L 150 530" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrLmeBack)"/>
+  <rect x="330" y="570" width="600" height="28" rx="14" fill="#e0e7ff"/>
+  <text x="630" y="589" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle">逻辑回扣：三阶段归因印证旧尺遗漏动态交互记忆，并确立后续记忆系统的评测靶场</text>
+
+  <text x="40" y="654" font-size="12" fill="#94a3b8">原创示意；数据与实验设计据 Wu et al. (ICLR 2025), LongMemEval (arXiv:2410.10813v2) 整理。</text>
+</svg>
