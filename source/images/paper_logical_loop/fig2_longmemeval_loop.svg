@@ -18,7 +18,7 @@
   <text x="60" y="162" font-size="12.5" fill="#1e3a8a">• 旧基准多为人-人静态闲聊</text>
   <text x="60" y="183" font-size="12.5" fill="#1e3a8a">  （MSC / LoCoMo / PerLTQA）</text>
   <text x="60" y="204" font-size="12.5" fill="#1e3a8a">• 缺少动态知识更新与拒答</text>
-  <text x="60" y="225" font-size="12.5" fill="#1e3a8a">• 先导实测商用助手露怯</text>
+  <text x="60" y="225" font-size="12.5" fill="#1e3a8a">• 先导实测暴露商用助手短板</text>
 
   <line x1="256" y1="175" x2="280" y2="175" stroke="#2563eb" stroke-width="2" marker-end="url(#arrLme)"/>
 
@@ -72,7 +72,7 @@
   <text x="300" y="288" font-size="13" font-weight="700" fill="#334155">数据规模与分层</text>
   <text x="300" y="313" font-size="12.5" fill="#475569">• 500 题：MR 133 / TR 133</text>
   <text x="300" y="334" font-size="12.5" fill="#475569">  KU 78 / IE 三子类共 156</text>
-  <text x="300" y="355" font-size="12.5" fill="#475569">  另含约 30 题拒答测试</text>
+  <text x="300" y="355" font-size="12.5" fill="#475569">  含 30 道拒答（_abs）测试</text>
   <text x="300" y="378" font-size="12.5" fill="#4338ca" font-weight="600">S: ~115k / M: ~1.5M tokens</text>
 
   <rect x="524" y="264" width="212" height="148" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
@@ -114,8 +114,8 @@
 
   <rect x="764" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
   <text x="780" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>
-  <text x="780" y="481" font-size="12" fill="#78350f">“模型答错是推理太弱，</text>
-  <text x="780" y="501" font-size="12" fill="#78350f">还是长程记忆真的垮了？”</text>
+  <text x="780" y="481" font-size="12" fill="#78350f">“模型答错是推理能力不足，</text>
+  <text x="780" y="501" font-size="12" fill="#78350f">还是长程记忆受干扰退化？”</text>
 
   <rect x="1004" y="434" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
   <text x="1020" y="458" font-size="12.5" font-weight="700" fill="#92400e">堵住的审稿质疑</text>

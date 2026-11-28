@@ -90,7 +90,7 @@
   <rect x="448" y="384" width="364" height="218" rx="12" fill="#fffaf5" stroke="#fdba74"/>
   <rect x="464" y="400" width="246" height="28" rx="6" fill="#ffedd5"/>
   <text x="476" y="419" font-size="14" font-weight="700" fill="#9a3412">Light2：主题感知短期记忆（STM）</text>
-  <text x="464" y="452" font-size="13" font-weight="700" fill="#b91c1c">对应病根：逐轮触发 LLM 调用，API 频次爆炸</text>
+  <text x="464" y="452" font-size="13" font-weight="700" fill="#b91c1c">对应病根：逐轮调用骨干模型，API 频次激增</text>
   <text x="464" y="479" font-size="12.5" fill="#334155">• 主题缓冲汇聚：将同主题片段暂存至 STM，</text>
   <text x="464" y="500" font-size="12.5" fill="#334155">  累计达到容量阈值 t_h 后再统一触发整理</text>
   <text x="464" y="524" font-size="12.5" fill="#334155">• 结构化摘要：用骨干模型按主题簇生成紧凑</text>
