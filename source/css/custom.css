@@ -728,6 +728,32 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+/* 桌面端右侧粘性栏独立滚动：解决页面中部浏览时无法滑动查看右下角「最新文章」及下方卡片的问题 */
+@media screen and (min-width: 901px) {
+  #aside-content .sticky_layout {
+    max-height: calc(100vh - 82px);
+    max-height: calc(100dvh - 82px);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    margin: -6px -10px;
+    padding: 6px 10px 18px;
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-color) transparent;
+    scrollbar-gutter: stable;
+  }
+
+  /* 防止 .page .sticky_layout (flex column) 压缩卡片高度，确保卡片保持自然高度并触发滚动 */
+  #aside-content .sticky_layout > .card-widget {
+    flex-shrink: 0;
+  }
+
+  /* 适度控制文章页目录区高度，让下方「最新文章」默认即可露出更多，且目录与粘性栏各自平滑滚动不串扰 */
+  .post #aside-content #card-toc .toc-content {
+    max-height: min(44vh, 360px);
+    overscroll-behavior-y: contain;
+  }
+}
+
 /* ---------------- 修复侧边栏悬停对比度 & 胶囊标签云 ---------------- */
 #aside-content .card-archives ul.card-archive-list > .card-archive-list-item a,
 #aside-content .card-categories ul.card-category-list > .card-category-list-item a {

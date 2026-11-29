@@ -59,7 +59,7 @@ social:
 # Image Settings
 # --------------------------------------
 
-favicon: /img/favicon.ico
+favicon: /img/favicon.ico?v=2
 
 avatar:
   img: /img/avatar.jpg
@@ -1075,6 +1075,8 @@ css_prefix: true
 inject:
   head:
     - <meta name="color-scheme" content="light dark">
+    - <link rel="icon" type="image/png" sizes="180x180" href="/img/favicon.png?v=2">
+    - <link rel="apple-touch-icon" href="/img/favicon.png?v=2">
     - <link rel="stylesheet" href="/css/custom.css">
   bottom:
     - <div id="reading-progress" aria-hidden="true"></div>
