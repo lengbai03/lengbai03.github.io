@@ -728,7 +728,20 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* 桌面端右侧粘性栏独立滚动：解决页面中部浏览时无法滑动查看右下角「最新文章」及下方卡片的问题 */
+/* 隐藏目录内容区与右侧粘性栏滚动条（保留滚轮与触控独立滑动） */
+#aside-content #card-toc .toc-content {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-y: contain;
+}
+
+#aside-content #card-toc .toc-content::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* 桌面端右侧粘性栏独立滚动（隐藏滚动条，避免页面中部浏览时无法滑动右下角「最新文章」） */
 @media screen and (min-width: 901px) {
   #aside-content .sticky_layout {
     max-height: calc(100vh - 82px);
@@ -737,9 +750,14 @@ body {
     overscroll-behavior-y: contain;
     margin: -6px -10px;
     padding: 6px 10px 18px;
-    scrollbar-width: thin;
-    scrollbar-color: var(--scrollbar-color) transparent;
-    scrollbar-gutter: stable;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  #aside-content .sticky_layout::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
   }
 
   /* 防止 .page .sticky_layout (flex column) 压缩卡片高度，确保卡片保持自然高度并触发滚动 */
@@ -750,7 +768,86 @@ body {
   /* 适度控制文章页目录区高度，让下方「最新文章」默认即可露出更多，且目录与粘性栏各自平滑滚动不串扰 */
   .post #aside-content #card-toc .toc-content {
     max-height: min(44vh, 360px);
-    overscroll-behavior-y: contain;
+    container-type: scroll-state;
+  }
+
+  /* 隐藏目录滚动条后提供轻柔的上下边缘滚动提示（scroll-state 查询 + 渐进降级回退） */
+  .post #aside-content #card-toc .toc-content::before,
+  .post #aside-content #card-toc .toc-content::after {
+    content: '';
+    display: block;
+    position: sticky;
+    block-size: 0.75rem;
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  .post #aside-content #card-toc .toc-content::before {
+    inset-block-start: 0;
+    margin-block-end: -0.75rem;
+    background: radial-gradient(farthest-side at 50% 0, rgba(91, 62, 46, 0.28), transparent);
+  }
+
+  .post #aside-content #card-toc .toc-content::after {
+    inset-block-end: 0;
+    margin-block-start: -0.75rem;
+    background: radial-gradient(farthest-side at 50% 100%, rgba(91, 62, 46, 0.28), transparent);
+  }
+
+  [data-theme='dark'] .post #aside-content #card-toc .toc-content::before {
+    background: radial-gradient(farthest-side at 50% 0, rgba(255, 191, 163, 0.24), transparent);
+  }
+
+  [data-theme='dark'] .post #aside-content #card-toc .toc-content::after {
+    background: radial-gradient(farthest-side at 50% 100%, rgba(255, 191, 163, 0.24), transparent);
+  }
+
+  @container scroll-state(scrollable: block-start) {
+    .post #aside-content #card-toc .toc-content::before {
+      opacity: 1;
+    }
+  }
+
+  @container scroll-state(scrollable: block-end) {
+    .post #aside-content #card-toc .toc-content::after {
+      opacity: 1;
+    }
+  }
+
+  @supports not (container-type: scroll-state) {
+    @keyframes toc-show-shadow {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .post #aside-content #card-toc .toc-content::before,
+    .post #aside-content #card-toc .toc-content::after {
+      animation: toc-show-shadow linear both;
+      animation-timeline: scroll();
+    }
+
+    .post #aside-content #card-toc .toc-content::before {
+      animation-range: 0 1.5rem;
+    }
+
+    .post #aside-content #card-toc .toc-content::after {
+      animation-direction: reverse;
+      animation-range: calc(100% - 1.5rem) 100%;
+    }
+  }
+
+  @supports not ((container-type: scroll-state) or (animation-timeline: scroll())) {
+    .post #aside-content #card-toc .toc-content {
+      background:
+        linear-gradient(var(--card-bg) 30%, transparent) top / 100% 2rem no-repeat local,
+        linear-gradient(transparent, var(--card-bg) 70%) bottom / 100% 2rem no-repeat local,
+        radial-gradient(farthest-side at 50% 0, rgba(91, 62, 46, 0.24), transparent) top / 100% 0.75rem no-repeat,
+        radial-gradient(farthest-side at 50% 100%, rgba(91, 62, 46, 0.24), transparent) bottom / 100% 0.75rem no-repeat,
+        var(--card-bg);
+    }
   }
 }
 
