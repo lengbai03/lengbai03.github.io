@@ -5,37 +5,103 @@ type: page
 comments: false
 ---
 
-按研究方向整理的长期专栏。论文笔记统一使用「动机 → 方法 → 实验 → 思考」的模板。
+按研究方向整理的长期知识专栏。论文拆解坚持「痛点动机 → 机制设计 → 实证归因 → 个人思考」的逻辑闭环，方便系统回溯与横向对照。
 
-## 具身智能与 VLN
-
-围绕视觉语言导航的任务设定、评测指标与前沿方法。
-
-- [VLN 入门：R2R 任务与评测指标](/2026/11/09/vln-r2r-basics/)
-- [VLN 中的指令-视觉对齐](/2026/11/08/vln-instruction-visual-alignment/)
-- 全部文章：[VLN 分类](/categories/VLN/)
-
-## 大模型与智能体
-
-微调方法、模型结构与智能体能力。
-
-- [大模型 LoRA 微调笔记](/2026/11/09/llm-lora-notes/)
-- 更多见：[大模型分类](/categories/大模型/)
-
-## 强化学习
-
-策略优化与训练实践。
-
-- [PPO 算法核心思路](/2026/11/09/rl-ppo-notes/)
-- 更多见：[强化学习分类](/categories/强化学习/)
-
-## 机器学习基础
-
-- [偏差-方差权衡](/2026/11/09/ml-bias-variance/)
-- [分类模型评估指标](/2026/11/08/ml-evaluation-metrics/)
-- 更多见：[机器学习分类](/categories/机器学习/)
-
-## 深度学习
-
-- [Transformer 架构速览](/2026/11/09/dl-transformer-notes/)
-- 更多见：[深度学习分类](/categories/深度学习/)
+<div class="columns-bento">
+  <section class="column-card column-card--warm">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-brain" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">大模型与智能体记忆</h2>
+        <p class="column-card__desc">长期交互记忆基准、轻量记忆架构、前瞻性记忆与顶会论文方法论。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/27/paper-logical-loop-benchmark-and-method/">顶会论文的逻辑闭环怎么搭？（LongMemEval &amp; LightMem 拆解）</a></li>
+      <li><a href="/2026/11/10/pro_memory/">面向主动式 LLM 智能体的前瞻性记忆：Pro-Memory 论文笔记</a></li>
+      <li><a href="/2026/11/09/llm-lora-notes/">大模型 LoRA 微调笔记</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/大模型/">进入大模型分类 →</a>
+    </div>
+  </section>
+  <section class="column-card column-card--blue">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-compass" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">具身智能与 VLN</h2>
+        <p class="column-card__desc">围绕视觉语言导航的任务设定、评测指标与指令—视觉对齐方法。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/09/vln-r2r-basics/">VLN 入门 —— R2R 任务与评测指标</a></li>
+      <li><a href="/2026/11/08/vln-instruction-visual-alignment/">VLN 中的指令-视觉对齐</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/VLN/">进入 VLN 分类 →</a>
+    </div>
+  </section>
+  <section class="column-card column-card--warm">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-lightbulb" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">认知科学与人类记忆</h2>
+        <p class="column-card__desc">从认知心理学实验出发，理解人类记忆机制并反哺智能体系统设计。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/11/prospective-memory/">前瞻性记忆：为什么我们记得要做，却常常没做？</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/认知科学/">进入认知科学分类 →</a>
+    </div>
+  </section>
+  <section class="column-card column-card--blue">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-robot" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">强化学习</h2>
+        <p class="column-card__desc">策略优化核心思路、目标函数直觉与训练实践。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/09/rl-ppo-notes/">PPO 算法核心思路</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/强化学习/">进入强化学习分类 →</a>
+    </div>
+  </section>
+  <section class="column-card column-card--warm">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-layer-group" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">机器学习与深度学习基础</h2>
+        <p class="column-card__desc">核心架构速览、泛化误差分析与模型评测指标梳理。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/09/dl-transformer-notes/">Transformer 架构速览</a></li>
+      <li><a href="/2026/11/09/ml-bias-variance/">偏差-方差权衡</a></li>
+      <li><a href="/2026/11/08/ml-evaluation-metrics/">分类模型评估指标</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/机器学习/">机器学习</a>
+      <a class="column-card__more" href="/categories/深度学习/">深度学习 →</a>
+    </div>
+  </section>
+  <section class="column-card column-card--blue">
+    <div class="column-card__head">
+      <span class="column-card__badge"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></span>
+      <div>
+        <h2 class="column-card__title">工具实践与排障记录</h2>
+        <p class="column-card__desc">科研日常中踩过的网络、环境与效率工具实测笔记。</p>
+      </div>
+    </div>
+    <ul class="column-card__list">
+      <li><a href="/2026/11/12/flclash-adspower-chain-proxy-troubleshooting/">FlClash（Mihomo）链式代理配置与节点实测记录</a></li>
+    </ul>
+    <div class="column-card__foot">
+      <a class="column-card__more" href="/categories/工具实践/">进入工具实践分类 →</a>
+    </div>
+  </section>
+</div>

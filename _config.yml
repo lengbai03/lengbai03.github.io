@@ -3,11 +3,11 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 冷白03 · 具身智能笔记
-subtitle: '具身智能 · VLN · 大模型'
-description: '记录 VLN、具身智能、机器学习、深度学习、强化学习与大模型的学习与研究'
-keywords: VLN,视觉语言导航,具身智能,Embodied AI,机器学习,深度学习,强化学习,大模型,论文笔记
-author: lengbai03
+title: 冷冷的研究小窝
+subtitle: '具身智能 · 大模型 · 认知与记忆'
+description: '冷冷的个人博客，记录具身智能、视觉语言导航（VLN）、大模型记忆与科研方法论的阅读与思考'
+keywords: VLN,视觉语言导航,具身智能,Embodied AI,大模型,记忆,机器学习,深度学习,强化学习,论文笔记
+author: 冷冷
 language: zh-CN
 timezone: 'Asia/Shanghai'
 

@@ -11,7 +11,7 @@
 
 nav:
   # Navigation bar logo image
-  logo: /img/cat-badge.svg
+  logo: /img/avatar.jpg
   display_title: true
   display_post_title: true
   # Whether to fix navigation bar
@@ -62,7 +62,7 @@ social:
 favicon: /img/favicon.ico
 
 avatar:
-  img: https://images.unsplash.com/photo-1649023108649-cb92a72f23f2?auto=format&fit=crop&w=480&h=480&q=85
+  img: /img/avatar.jpg
   effect: false
 
 # Disable all banner images
@@ -109,7 +109,7 @@ cover:
 
 # Replace Broken Images
 error_img:
-  flink: https://images.unsplash.com/photo-1649023108649-cb92a72f23f2?auto=format&fit=crop&w=480&h=480&q=85
+  flink: /img/avatar.jpg
   post_page: https://images.unsplash.com/photo-1548802673-380ab8ebc7b7?auto=format&fit=crop&w=960&q=80
 
 # A simple 404 page
@@ -168,9 +168,9 @@ subtitle:
   source: false
   # If you close the typewriter effect, the subtitle will only show the first line of sub
   sub:
-    - 🐾 具身智能（Embodied AI）· 视觉语言导航（VLN）
-    - 🐱 猫咪陪读的午后 · 记录大模型与强化学习笔记
-    - ☀️ 慢下来啃硬核论文，把思考留在温暖的小窝里
+    - 具身智能 · 视觉语言导航 · 大模型记忆
+    - 慢下来啃透一篇论文，把直觉沉淀为清晰笔记
+    - 头顶小蓝鱼的科研书房 · 保持好奇，常有回响
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
@@ -199,7 +199,7 @@ index_post_content:
 toc:
   post: true
   page: false
-  number: true
+  number: false
   expand: false
   # Only for post
   style_simple: false
@@ -270,7 +270,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text: '🐾 愿每一份好奇心，都有毛茸茸的温柔回响'
+  custom_text: '愿每一份好奇心，都有温柔而扎实的回响'
 
 # --------------------------------------
 # Aside Settings
@@ -290,15 +290,15 @@ aside:
     category: true
   card_author:
     enable: true
-    description: 具身智能与 VLN 笔记 · 有猫陪读的科研小窝 🐾
+    description: 具身智能 · 大模型记忆 · 有猫陪读的科研小窝
     button:
       enable: true
       icon: fab fa-github
-      text: GitHub · 去小窝看看
+      text: GitHub · 看看代码
       link: https://github.com/lengbai03
   card_announcement:
     enable: true
-    content: ☀️ 欢迎来到冷白03的小窝！这里记录具身智能、VLN 与大模型的学习日常，愿每一篇硬核笔记都有毛茸茸的治愈相伴 🐾
+    content: 欢迎来到冷冷的小窝。这里记录具身智能、VLN、大模型记忆与科研方法论笔记，愿每次来访都有新收获。
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -1077,7 +1077,7 @@ inject:
     - <meta name="color-scheme" content="light dark">
     - <link rel="stylesheet" href="/css/custom.css">
   bottom:
-    # - <script src="xxxx"></script>
+    - <div id="reading-progress" aria-hidden="true"></div>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
