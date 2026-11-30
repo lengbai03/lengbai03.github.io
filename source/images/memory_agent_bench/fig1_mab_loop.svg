@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="700" viewBox="0 0 1260 700" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+  <defs>
+    <marker id="arrMab" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrMabBack" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#4f46e5"/>
+    </marker>
+  </defs>
+
+  <rect width="1260" height="700" rx="14" fill="#ffffff" stroke="#dbe2ea"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#111827">MemoryAgentBench（ICLR 2026）五环逻辑闭环拆解</text>
+  <text x="40" y="76" font-size="14.5" fill="#64748b">Hu et al.：划清“静态长上下文”与“增量多轮记忆”的界限，用四维认知标尺对 17 种记忆智能体开展全景诊断</text>
+
+  <!-- Row 1: Five Rings -->
+  <rect x="44" y="106" width="212" height="142" rx="10" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="60" y="133" font-size="15" font-weight="700" fill="#1d4ed8">① 痛点定位与盲区揭露</text>
+  <text x="60" y="159" font-size="12.5" fill="#1e3a8a">• Agent 基准偏规划执行轻记忆</text>
+  <text x="60" y="180" font-size="12.5" fill="#1e3a8a">• 长文本基准单次静态整块输入</text>
+  <text x="60" y="201" font-size="12.5" fill="#1e3a8a">• 点破 Memory ≠ Long Context</text>
+  <text x="60" y="222" font-size="12.5" fill="#1e3a8a">• 旧记忆集无一覆盖四维能力</text>
+
+  <line x1="256" y1="177" x2="280" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arrMab)"/>
+
+  <rect x="284" y="106" width="212" height="142" rx="10" fill="#eef2ff" stroke="#a5b4fc"/>
+  <text x="300" y="133" font-size="15" font-weight="700" fill="#4338ca">② 基准构建与效度自证</text>
+  <text x="300" y="159" font-size="12.5" fill="#312e81">• 认知理论导出 AR/TTL/LRU/SF</text>
+  <text x="300" y="180" font-size="12.5" fill="#312e81">• 分块流式对话包裹协议</text>
+  <text x="300" y="201" font-size="12.5" fill="#312e81">• 新建 EventQA 与冲突覆盖集</text>
+  <text x="300" y="222" font-size="12.5" fill="#312e81">• 6K 缩微与零样本探针自证</text>
+
+  <line x1="496" y1="177" x2="520" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arrMab)"/>
+
+  <rect x="524" y="106" width="212" height="142" rx="10" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="540" y="133" font-size="15" font-weight="700" fill="#c2410c">③ 诊断指标与协议拉齐</text>
+  <text x="540" y="159" font-size="12.5" fill="#7c2d12">• 按题型分设 SubEM/Acc/R@5</text>
+  <text x="540" y="180" font-size="12.5" fill="#7c2d12">• 复用经人机校准的 GPT-4o 裁判</text>
+  <text x="540" y="201" font-size="12.5" fill="#7c2d12">• 统一 GPT-4o-mini 生成底座</text>
+  <text x="540" y="222" font-size="12.5" fill="#7c2d12">• 统一提示词模板与 Top-K=10</text>
+
+  <line x1="736" y1="177" x2="760" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arrMab)"/>
+
+  <rect x="764" y="106" width="212" height="142" rx="10" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="780" y="133" font-size="15" font-weight="700" fill="#b91c1c">④ 反差评测与多维干预</text>
+  <text x="780" y="159" font-size="12.5" fill="#7f1d1d">• 横评 LC / RAG / Agentic 17 系统</text>
+  <text x="780" y="180" font-size="12.5" fill="#7f1d1d">• 揭示局部检索 vs 全局理解错位</text>
+  <text x="780" y="201" font-size="12.5" fill="#7f1d1d">• 粒度跷跷板与等预算阈值消融</text>
+  <text x="780" y="222" font-size="12.5" fill="#7f1d1d">• 骨干替换与覆写提示词干预</text>
+
+  <line x1="976" y1="177" x2="1000" y2="177" stroke="#2563eb" stroke-width="2" marker-end="url(#arrMab)"/>
+
+  <rect x="1004" y="106" width="212" height="142" rx="10" fill="#ecfdf5" stroke="#86efac"/>
+  <text x="1020" y="133" font-size="15" font-weight="700" fill="#047857">⑤ 结构化归因与回扣</text>
+  <text x="1020" y="159" font-size="12.5" fill="#065f46">• 剖析 Top-K 切片破坏全局土壤</text>
+  <text x="1020" y="180" font-size="12.5" fill="#065f46">• 确诊多跳选择性遗忘共性顽疾</text>
+  <text x="1020" y="201" font-size="12.5" fill="#065f46">• 算清构建耗时与单题摊销账</text>
+  <text x="1020" y="222" font-size="12.5" fill="#065f46">• 锚定下一代状态覆写记忆方向</text>
+
+  <!-- Row 2: Empirical Evidence -->
+  <rect x="44" y="270" width="212" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="60" y="294" font-size="13" font-weight="700" fill="#334155">对比矩阵硬证据</text>
+  <text x="60" y="318" font-size="12.5" fill="#475569">横比 MemoryBank / LoCoMo /</text>
+  <text x="60" y="339" font-size="12.5" fill="#475569">LongMemEval 等 6 大基准：</text>
+  <text x="60" y="362" font-size="12.5" fill="#1d4ed8" font-weight="600">• 均缺 TTL 或 SF 系统考察</text>
+  <text x="60" y="383" font-size="12.5" fill="#475569">• 鲜少将 LC、RAG 与商用</text>
+  <text x="60" y="404" font-size="12.5" fill="#475569">  记忆智能体同台拉齐评测</text>
+
+  <rect x="284" y="270" width="212" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="300" y="294" font-size="13" font-weight="700" fill="#334155">超长规模与可解性自证</text>
+  <text x="300" y="318" font-size="12.5" fill="#475569">• 2,071 题，103K–1.44M 深度</text>
+  <text x="300" y="340" font-size="12.5" fill="#4338ca" font-weight="600">• o4-mini 6K FC-MH 达 80%</text>
+  <text x="300" y="361" font-size="12.5" fill="#475569">  升至 32K 骤跌至 14.0%</text>
+  <text x="300" y="383" font-size="12.5" fill="#4338ca" font-weight="600">• TTL 零样本 &lt;4% → 48.6%</text>
+  <text x="300" y="404" font-size="12.5" fill="#475569">  排除预训练先验作弊</text>
+
+  <rect x="524" y="270" width="212" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="540" y="294" font-size="13" font-weight="700" fill="#334155">高效与公平评测设计</text>
+  <text x="540" y="318" font-size="12.5" fill="#475569">• 512 / 4096 分块逐轮喂入</text>
+  <text x="540" y="339" font-size="12.5" fill="#475569">• “单长流配多题”摊销注入：</text>
+  <text x="540" y="361" font-size="12.5" fill="#c2410c" font-weight="600">  LME(S*) 5 段对话配 300 题</text>
+  <text x="540" y="383" font-size="12.5" fill="#475569">• SF 统一赋予事实递增序号</text>
+  <text x="540" y="404" font-size="12.5" fill="#475569">  明确“新号覆盖旧号”规则</text>
+
+  <rect x="764" y="270" width="212" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="780" y="294" font-size="13" font-weight="700" fill="#334155">三大能力错位反差</text>
+  <text x="780" y="318" font-size="12.5" fill="#475569">• AR：HippoRAG-v2 65.1% 胜</text>
+  <text x="780" y="339" font-size="12.5" fill="#475569">• LRU：GPT-5-mini 66.2%，</text>
+  <text x="780" y="360" font-size="12.5" fill="#b91c1c" font-weight="600">  GraphRAG 摘要跌至 0.4 分</text>
+  <text x="780" y="382" font-size="12.5" fill="#b91c1c" font-weight="600">• FC-MH：除 GPT-5-mini 28%</text>
+  <text x="780" y="403" font-size="12.5" fill="#475569">  其余全线仅 1.0%–7.0%</text>
+
+  <rect x="1004" y="270" width="212" height="156" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="1020" y="294" font-size="13" font-weight="700" fill="#334155">排除伪解与工程洞察</text>
+  <text x="1020" y="318" font-size="12.5" fill="#475569">• 激进覆写 Prompt 下 FC-MH</text>
+  <text x="1020" y="339" font-size="12.5" fill="#475569">  仅 4.0%，证伪提示词捷径</text>
+  <text x="1020" y="361" font-size="12.5" fill="#047857" font-weight="600">• MIRIX 换 4.1-mini 涨 +9.7</text>
+  <text x="1020" y="383" font-size="12.5" fill="#475569">• MH-QA 单题成本 $0.016 胜</text>
+  <text x="1020" y="404" font-size="12.5" fill="#475569">  裸长窗口 $0.043（75 vs 66）</text>
+
+  <!-- Row 3: Reviewer Defense -->
+  <rect x="44" y="448" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="60" y="472" font-size="12.5" font-weight="700" fill="#92400e">回应的审稿质疑</text>
+  <text x="60" y="495" font-size="12" fill="#78350f">“直接拿 RULER / ∞-Bench 测</text>
+  <text x="60" y="515" font-size="12" fill="#78350f">记忆智能体不就行了吗？”</text>
+
+  <rect x="284" y="448" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="300" y="472" font-size="12.5" font-weight="700" fill="#92400e">回应的审稿质疑</text>
+  <text x="300" y="495" font-size="12" fill="#78350f">“262K 冲突集全军覆没，是不是</text>
+  <text x="300" y="515" font-size="12" fill="#78350f">合成题本身不可解或靠背诵？”</text>
+
+  <rect x="524" y="448" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="540" y="472" font-size="12.5" font-weight="700" fill="#92400e">回应的审稿质疑</text>
+  <text x="540" y="495" font-size="12" fill="#78350f">“不同框架提示词和底座各异，</text>
+  <text x="540" y="515" font-size="12" fill="#78350f">怎么保证比的是记忆机制？”</text>
+
+  <rect x="764" y="448" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="780" y="472" font-size="12.5" font-weight="700" fill="#92400e">回应的审稿质疑</text>
+  <text x="780" y="495" font-size="12" fill="#78350f">“RAG 在全局任务输给长窗口，</text>
+  <text x="780" y="515" font-size="12" fill="#78350f">只是因为检索词元预算太少？”</text>
+
+  <rect x="1004" y="448" width="212" height="92" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="1020" y="472" font-size="12.5" font-weight="700" fill="#92400e">回应的审稿质疑</text>
+  <text x="1020" y="495" font-size="12" fill="#78350f">“加一句强制覆盖新事实的</text>
+  <text x="1020" y="515" font-size="12" fill="#78350f">Prompt 能否轻松解决遗忘？”</text>
+
+  <!-- Closure feedback arrow -->
+  <path d="M 1110 540 L 1110 598 L 150 598 L 150 544" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrMabBack)"/>
+  <rect x="310" y="584" width="640" height="28" rx="14" fill="#e0e7ff"/>
+  <text x="630" y="603" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle">逻辑回扣：实证“无单一架构通吃四维能力”，印证增量记忆基准与动态状态覆写机制的紧迫性</text>
+
+  <text x="40" y="668" font-size="12" fill="#94a3b8">原创示意；实验设定与指标据 Hu et al. (ICLR 2026), MemoryAgentBench (arXiv:2507.05257v4) 整理。</text>
+</svg>
