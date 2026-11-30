@@ -1,0 +1,9 @@
+arXiv API Terms of Use & License Notification
+Timestamp: 2026-11-27T17:56:10+08:00
+Please check the arXiv API Terms of Use at https://info.arxiv.org/help/api/index.html and always verify the license of individual papers retrieved via the literature-search-arxiv skill for any usage restrictions.
+Retrieved papers:
+- LongMemEval (arXiv:2410.10813v2): https://arxiv.org/abs/2410.10813v2
+- LightMem (arXiv:2510.18866v4): https://arxiv.org/abs/2510.18866v4
+- MemoryAgentBench (arXiv:2507.05257v4): https://arxiv.org/abs/2507.05257v4
+- StructMem (arXiv:2604.21748v1): https://arxiv.org/abs/2604.21748v1
+- TriggerBench (arXiv:2606.23459v1): https://arxiv.org/abs/2606.23459v1
