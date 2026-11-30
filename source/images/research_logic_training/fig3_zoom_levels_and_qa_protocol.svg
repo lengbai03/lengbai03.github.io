@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="720" viewBox="0 0 1260 720" font-family="'Noto Sans SC','Microsoft YaHei',Arial,sans-serif">
+  <defs>
+    <marker id="arrDownBlue" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrOrange" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <rect width="1260" height="720" rx="14" fill="#ffffff" stroke="#dbe2ea"/>
+  <text x="40" y="48" font-size="24" font-weight="700" fill="#111827">学术表达实战训练图谱：三级颗粒度缩放 + 双向问答“坐标重锚”协议</text>
+  <text x="40" y="76" font-size="14.5" fill="#64748b">单向汇报练“按需伸缩细节”，双向讨论练“先握手再展开、被打断能归位”（左栏以 StructMem 为缩放蓝本）</text>
+
+  <!-- Left Panel: 3-Level Zoom -->
+  <rect x="40" y="102" width="688" height="538" rx="12" fill="#f8fbff" stroke="#bfdbfe"/>
+  <rect x="58" y="118" width="534" height="28" rx="6" fill="#dbeafe"/>
+  <text x="72" y="137" font-size="14" font-weight="700" fill="#1e40af">训练 A：手机录音“三级降维缩放”（把“然后/另外”全改成“正因为/所以”）</text>
+
+  <!-- Level 1: 30s -->
+  <rect x="58" y="162" width="652" height="122" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+  <rect x="74" y="176" width="198" height="24" rx="5" fill="#eff6ff"/>
+  <text x="84" y="193" font-size="13" font-weight="700" fill="#1d4ed8">L1 · 30秒电梯版（限 2 句话）</text>
+  <text x="284" y="193" font-size="12" fill="#64748b">禁提有几层、禁背公式，只讲“现有死穴 → 核心破局思想”</text>
+  <text x="74" y="220" font-size="12.5" fill="#1e293b">“长对话记忆里，扁平向量库丢了跨轮因果，而建知识图谱每来一句话都要做去重，花几十小时还</text>
+  <text x="74" y="241" font-size="12.5" fill="#1e293b">丢对话语境；<tspan font-weight="700" fill="#1d4ed8">正因为</tspan>基本单元选错了，<tspan font-weight="700" fill="#1d4ed8">所以我们</tspan>改存带时间戳的双视角自然语言事件，满 1 小时再</text>
+  <text x="74" y="262" font-size="12.5" fill="#1e293b">批量串联历史，不建图就把时间推理拉升 31 分，还省掉 95% 的建库开销。”</text>
+
+  <line x1="384" y1="284" x2="384" y2="304" stroke="#2563eb" stroke-width="2" marker-end="url(#arrDownBlue)"/>
+
+  <!-- Level 2: 3min -->
+  <rect x="58" y="308" width="652" height="136" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+  <rect x="74" y="322" width="226" height="24" rx="5" fill="#eef2ff"/>
+  <text x="84" y="339" font-size="13" font-weight="700" fill="#4338ca">L2 · 3分钟同行白板版（SCQA）</text>
+  <text x="312" y="339" font-size="12" fill="#64748b">补齐 15秒输入输出契约 + 1个具象案例 + 两正交机制</text>
+  <text x="74" y="366" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#312e81">S &amp; 契约</tspan>：流式输入几百轮带时间戳日常对话，回答跨期多跳与时间推理问题。</text>
+  <text x="74" y="388" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#312e81">C &amp; 反例</tspan>：问“两人哪年同去骄傲节”，扁平搜出孤立句误判没去过，三元组丢呼应语气算错年份。</text>
+  <text x="74" y="410" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#312e81">Q → A</tspan>：怎么不建图也保关系？① 写入期并行抽事实与互动关系并绑死时间戳 τ；② 利用对话时间</text>
+  <text x="74" y="430" font-size="12.5" fill="#1e293b">  局部性，每满 1 小时拉回同 τ 完整历史事件做受约束综合，双路协同检索作答。</text>
+
+  <line x1="384" y1="444" x2="384" y2="464" stroke="#2563eb" stroke-width="2" marker-end="url(#arrDownBlue)"/>
+
+  <!-- Level 3: 15min -->
+  <rect x="58" y="468" width="652" height="152" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+  <rect x="74" y="482" width="238" height="24" rx="5" fill="#ecfdf5"/>
+  <text x="84" y="499" font-size="13" font-weight="700" fill="#047857">L3 · 15分钟组会深水版（五环闭环）</text>
+  <text x="324" y="499" font-size="12" fill="#64748b">在 3 分钟骨架上挂载数学符号、主表总账与排他消融</text>
+  <text x="74" y="526" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#065f46">定量根因证据</tspan>：展示图记忆单段对话 402k 词元中，实体+关系去重吞掉 66%（二次方增长）。</text>
+  <text x="74" y="548" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#065f46">精确形式化</tspan>：给出 Φᵢ ∪ Ψᵢ 双视角公式与 E_τ(x*) 按时间戳全现场还原细节。</text>
+  <text x="74" y="570" font-size="12.5" fill="#1e293b">• <tspan font-weight="700" fill="#065f46">主动防杠实验</tspan>：① 扁平检索扩到 100 条仍卡在 75.78% 平台（证伪“只靠多塞上下文”）；② 撤掉</text>
+  <text x="74" y="592" font-size="12.5" fill="#1e293b">  时间戳约束后虚假连接暴涨 4–12 倍（证伪“自由脑补幻觉”）；③ 坦诚尚缺冲突覆写边界。</text>
+
+  <!-- Right Panel: Live Interaction Protocol -->
+  <rect x="748" y="102" width="472" height="538" rx="12" fill="#fffaf5" stroke="#fdba74"/>
+  <rect x="766" y="118" width="436" height="28" rx="6" fill="#ffedd5"/>
+  <text x="780" y="137" font-size="14" font-weight="700" fill="#9a3412">训练 B：双向讨论防崩盘（专治“背熟了稿，一聊还是乱”）</text>
+
+  <!-- Box 1: Premise Handshake -->
+  <rect x="766" y="162" width="436" height="162" rx="10" fill="#ffffff" stroke="#fdba74"/>
+  <text x="784" y="188" font-size="14.5" font-weight="700" fill="#c2410c">动作 1：开口前 30 秒“前提握手”（破同领域假象）</text>
+  <text x="784" y="212" font-size="12.5" fill="#475569">同领域同行常默认不同任务假设，开讲架构前先锁死边界：</text>
+  <rect x="784" y="224" width="400" height="84" rx="8" fill="#fff7ed"/>
+  <text x="798" y="246" font-size="12" fill="#7c2d12">• <tspan font-weight="700">锁输入流</tspan>：“不是整本书单次塞入，而是逐块流式写入。”</text>
+  <text x="798" y="268" font-size="12" fill="#7c2d12">• <tspan font-weight="700">锁硬约束</tspan>：“底座不微调，且前台回复不能被后台整理卡住。”</text>
+  <text x="798" y="290" font-size="12" fill="#7c2d12">• <tspan font-weight="700">确认频道</tspan>：“在这个设定下再看旧方法卡在哪——清楚吗？”</text>
+
+  <line x1="984" y1="324" x2="984" y2="348" stroke="#ea580c" stroke-width="2" marker-end="url(#arrOrange)"/>
+
+  <!-- Box 2: 3-Step Re-anchoring -->
+  <rect x="766" y="352" width="436" height="268" rx="10" fill="#ffffff" stroke="#fdba74"/>
+  <text x="784" y="378" font-size="14.5" font-weight="700" fill="#c2410c">动作 2：被打断追问时的“三步坐标重锚法”</text>
+  <text x="784" y="401" font-size="12.5" fill="#475569">严禁顺着细节下潜超过 60 秒，按固定三拍把话题接回主干：</text>
+
+  <rect x="784" y="414" width="400" height="54" rx="7" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="798" y="435" font-size="12.5" font-weight="700" fill="#b91c1c">第 1 拍 · 定坐标（帮听众定位问题在哪根线上）</text>
+  <text x="798" y="455" font-size="12" fill="#7f1d1d">“您问的正好是第 2 层跨事件合并潜在的幻觉风险。”</text>
+
+  <rect x="784" y="478" width="400" height="64" rx="7" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="798" y="499" font-size="12.5" font-weight="700" fill="#1d4ed8">第 2 拍 · 先结论后证据（一句话准星，两句话数据）</text>
+  <text x="798" y="519" font-size="12" fill="#1e3a8a">“结论是虚假连接低于 3.7%——靠强制引用源时间戳；</text>
+  <text x="798" y="535" font-size="12" fill="#1e3a8a">反证实验里一旦撤掉该约束，错误率确实会涨 5–10 倍。”</text>
+
+  <rect x="784" y="552" width="400" height="54" rx="7" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="798" y="573" font-size="12.5" font-weight="700" fill="#047857">第 3 拍 · 架桥归位（把局部回答扣回原主线）</text>
+  <text x="798" y="593" font-size="12" fill="#065f46">“正因为守住了保真度，时间推理才能稳涨——接着看主表。”</text>
+
+  <!-- Footer -->
+  <rect x="40" y="654" width="1180" height="38" rx="8" fill="#f1f5f9"/>
+  <text x="630" y="678" font-size="13.5" font-weight="600" fill="#334155" text-anchor="middle">检验掌控感的唯一标志：随时被叫停压缩到 30 秒不丢主魂，随时被追问捅进细节 1 分钟内还能稳稳跳回主干。</text>
+  <text x="40" y="708" font-size="12" fill="#94a3b8">原创示意；左栏三级表达重构示范据 Xu et al. (ACL 2026), StructMem (arXiv:2604.21748v1) 整理。</text>
+</svg>

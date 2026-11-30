@@ -17,7 +17,10 @@ comments: false
       </div>
     </div>
     <ul class="column-card__list">
+      <li><a href="/2026/11/30/from-wild-to-pro-research-logic/">科研如何从“野路子”练成“正规军”？研究逻辑与学术表达训练指南</a></li>
       <li><a href="/2026/11/27/paper-logical-loop-benchmark-and-method/">顶会论文的逻辑闭环怎么搭？（LongMemEval &amp; LightMem 拆解）</a></li>
+      <li><a href="/2026/11/30/memory-agent-bench-logical-loop/">用五环逻辑闭环拆解 MemoryAgentBench（ICLR 2026）</a></li>
+      <li><a href="/2026/11/30/structmem-logical-loop/">用五环逻辑闭环拆解 StructMem（ACL 2026）</a></li>
       <li><a href="/2026/11/10/pro_memory/">面向主动式 LLM 智能体的前瞻性记忆：Pro-Memory 论文笔记</a></li>
       <li><a href="/2026/11/09/llm-lora-notes/">大模型 LoRA 微调笔记</a></li>
     </ul>
