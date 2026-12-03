@@ -1558,3 +1558,301 @@ h3,
     display: none;
   }
 }
+
+/* ---------------- 科研配色文章：交互色卡条与 ECharts 响应式画布 ---------------- */
+.sci-toolbar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 1.1em 0 1.5em;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--search-bg);
+  border: 1px solid var(--pet-card-border);
+}
+
+.sci-toolbar-bar__hint {
+  font-size: 0.88rem;
+  color: var(--blockquote-color);
+}
+
+.sci-toolbar-bar__hint i {
+  margin-right: 6px;
+  color: var(--btn-bg);
+}
+
+.sci-paper-toggle-btn,
+.sci-swatch-btn {
+  appearance: none;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-btn-border);
+  background: var(--card-bg);
+  color: var(--pet-hover-text);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+}
+
+.sci-paper-toggle-btn:hover,
+.sci-paper-toggle-btn.is-active,
+.sci-swatch-btn:hover {
+  background: var(--btn-bg);
+  color: var(--btn-color);
+  border-color: var(--btn-bg);
+  transform: translateY(-1px);
+}
+
+.sci-swatch-panel {
+  margin: 1.15em 0 1.45em;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--pet-card-border);
+  box-shadow: 0 6px 20px rgba(138, 86, 52, 0.06);
+}
+
+.sci-swatch-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.sci-swatch-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sci-swatch-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--text-highlight-color);
+}
+
+.sci-swatch-badge {
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--fish-blue-bg);
+  color: var(--fish-blue);
+  border: 1px solid var(--fish-blue-border);
+}
+
+.sci-swatch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 10px;
+}
+
+.sci-swatch-grid--p2 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.sci-swatch-grid--p3 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media screen and (max-width: 680px) {
+  .sci-swatch-grid,
+  .sci-swatch-grid--p2,
+  .sci-swatch-grid--p3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sci-swatch-chip {
+  appearance: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--search-bg);
+  border: 1px solid var(--pet-card-border);
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.sci-swatch-chip:hover {
+  transform: translateY(-2px);
+  border-color: rgba(191, 83, 44, 0.42);
+  box-shadow: 0 8px 18px rgba(138, 86, 52, 0.12);
+}
+
+.sci-swatch-color {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  height: 44px;
+  padding: 4px 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.sci-swatch-meta {
+  display: flex;
+  flex-direction: column;
+  padding: 7px 9px 8px;
+  gap: 2px;
+}
+
+.sci-swatch-hex {
+  font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-highlight-color);
+}
+
+.sci-swatch-sub {
+  font-size: 0.73rem;
+  color: var(--card-meta);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sci-chart-grid {
+  display: grid;
+  gap: 16px;
+  margin: 1.2em 0 1.45em;
+}
+
+.sci-chart-grid--2col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media screen and (max-width: 820px) {
+  .sci-chart-grid--2col {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sci-chart-card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 16px 10px;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--pet-card-border);
+  box-shadow: 0 6px 20px rgba(138, 86, 52, 0.06);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.sci-chart-card--full {
+  margin: 1.2em 0 1.15em;
+}
+
+.sci-chart-card.is-paper-white {
+  background: #ffffff !important;
+  border-color: #e2e8f0 !important;
+}
+
+.sci-chart-card.is-paper-white .sci-chart-card__title {
+  color: #1e293b !important;
+}
+
+.sci-chart-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--pet-card-border);
+}
+
+.sci-chart-card.is-paper-white .sci-chart-card__head {
+  border-bottom-color: #e2e8f0;
+}
+
+.sci-chart-card__title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--text-highlight-color);
+}
+
+.sci-chart-card__tag {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  background: var(--pet-pill-bg);
+  color: var(--pet-pill-text);
+  white-space: nowrap;
+}
+
+.sci-chart-canvas {
+  width: 100%;
+}
+
+.sci-chart-canvas--md {
+  height: 340px;
+}
+
+.sci-chart-canvas--lg {
+  height: 390px;
+}
+
+@media screen and (max-width: 600px) {
+  .sci-chart-canvas--md {
+    height: 300px;
+  }
+
+  .sci-chart-canvas--lg {
+    height: 330px;
+  }
+}
+
+/* 图表组紧跟的期刊图注同样居中美化 */
+#article-container .sci-chart-grid + p:has(> em:only-child),
+#article-container .sci-chart-card + p:has(> em:only-child) {
+  margin-top: -4px;
+  margin-bottom: 1.55em;
+  text-align: center;
+}
+
+#article-container .sci-chart-grid + p > em:only-child,
+#article-container .sci-chart-card + p > em:only-child {
+  font-style: normal;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--card-meta);
+}
+
+.sci-copy-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  transform: translate(-50%, 14px);
+  z-index: 9999;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(44, 30, 22, 0.92);
+  color: #fffaf4;
+  font-size: 0.85rem;
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.sci-copy-toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

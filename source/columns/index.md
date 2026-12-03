@@ -96,11 +96,12 @@ comments: false
     <div class="column-card__head">
       <span class="column-card__badge"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></span>
       <div>
-        <h2 class="column-card__title">工具实践与排障记录</h2>
-        <p class="column-card__desc">科研日常中踩过的网络、环境与效率工具实测笔记。</p>
+        <h2 class="column-card__title">工具实践与科研可视化</h2>
+        <p class="column-card__desc">论文图表学术配色、效率工具与网络环境排障实测笔记。</p>
       </div>
     </div>
     <ul class="column-card__list">
+      <li><a href="/2026/12/04/scientific-color-palettes-echarts/">科研论文图表怎么配色才不“脏”？三组经典色卡拆解与 ECharts 实战方案</a></li>
       <li><a href="/2026/11/12/flclash-adspower-chain-proxy-troubleshooting/">FlClash（Mihomo）链式代理配置与节点实测记录</a></li>
     </ul>
     <div class="column-card__foot">
